@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Project Design</title>
+    <script defer src="main.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bad+Script&family=Playwrite+IT+Moderna:wght@100..400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Sriracha&display=swap" rel="stylesheet">
+</head>
+
+<body onload="loadData()">
+    <h1>To Do List!</h1>
+    <form onsubmit="addToDo()" method="dialog">
+        <div class="form-field">
+            <label>Enter Task Tittle: </label>
+            <input type="text" id="tittleTextBox" class="formBoxes">
+            <br>
+            <label id="taskLabel">Enter Your Task:</label>
+            <textarea id="taskTextBox" class="formBoxes"></textarea>
+        </div>
+        <br>
+        <div class="form-field2">
+            <label id="timeLabel">Enter Date & Time: </label>
+            <input type="datetime-local" id="timeTextBox" class="formBoxes">
+        </div>
+
+        <div class="button-group">
+            <button type="reset" class="clearButton">Clear</button>
+            <button type="submit" class="addButton">Add</button>    
+        </div>
+    </form>
+
+    <div id="containerDiv"></div>
+
+</body>
+
+</html>

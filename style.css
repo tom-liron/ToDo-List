@@ -1,0 +1,167 @@
+/* Basic page setup: font, background */
+body {
+    font-family: "Sriracha", cursive;
+    background: url('assets/images/office_table.jpg') no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+}
+
+/* Page title style */
+h1 {
+    font-family: "Bad Script", cursive;
+    text-align: center;
+    color: #333;
+    margin-top: 20px;
+    font-size: 2.5em;
+}
+
+/* Form container styling */
+form {
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 700px;
+    width: 90%;
+    box-sizing: border-box;
+}
+
+/* Form fields layout */
+.form-field, .form-field2 {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+/* Labels styling */
+.form-field label, .form-field2 label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Inputs and textareas styling */
+.formBoxes {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    font-size: 1em;
+    box-sizing: border-box;
+}
+
+/* Textarea resizing */
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Button group layout */
+.button-group {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+}
+
+/* General button style */
+button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+}
+
+/* Add button color */
+.addButton {
+    background-color: #4CAF50;
+}
+
+/* Add button hover effect */
+.addButton:hover {
+    background-color: #45a049;
+    transform: scale(1.05);
+}
+
+/* Clear button color */
+.clearButton {
+    background-color: #f44336;
+}
+
+/* Clear button hover effect */
+.clearButton:hover {
+    background-color: #e53935;
+    transform: scale(1.05);
+}
+
+/* Container for task cards (grid layout) */
+#containerDiv {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 1400px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Task card styling */
+.card {
+    background: rgba(255, 255, 255, 0.85);
+    border: 1px solid #ddd;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    padding: 15px;
+    position: relative;
+    height: 260px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Delete button inside card */
+.card>span {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    font-size: 1.2em;
+    color: #f44336;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+/* Hover effect for delete button */
+.card>span:hover {
+    transform: scale(1.3);
+}
+
+/* Task title inside card */
+.taskTitle {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #333;
+}
+
+/* Task description inside card (scrollable) */
+.taskTextCard {
+    flex-grow: 1;
+    margin: 10px 0;
+    padding: 10px;
+    background-color: #fafafa;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 0.95em;
+    overflow-y: auto;
+    scrollbar-color: #ccc transparent;
+}
+
+/* Date text under task */
+#dateText {
+    font-size: 0.75em;
+    text-align: center;
+    color: #666;
+}
